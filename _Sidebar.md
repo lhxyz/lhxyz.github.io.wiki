@@ -1,23 +1,23 @@
 ## Getting Started
 
 * [Getting Started with Kingfisher](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+    * [Install Kingfisher](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
+    * [Cheat Sheet](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
+* [API Reference](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
 
 ## Migration Guide
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [3.0 Migration Guide](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
+* [2.0 Migration Guide](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
 
 ## Communication
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [FAQ](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
+* [Ask a question](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
+* [Submit an issue](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
+* [Open a pull request](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/lhxyz/lhxyz.github.io/wiki/Home/)
 
