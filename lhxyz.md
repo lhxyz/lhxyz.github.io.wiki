@@ -1,0 +1,1 @@
+https://github.com/lhxyz/lhxyz.github.io/wiki/_new
