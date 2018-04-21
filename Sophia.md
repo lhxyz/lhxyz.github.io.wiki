@@ -19,4 +19,4 @@
 * >却无缘再聚怨苍天变了心
 
 ***
-[fjw-yctblx.mp3](http://other.web.re01.sycdn.kuwo.cn/resource/n3/75/88/1814616326.mp3)
+https://lhxyz.github.io/[fjw-yctblx.mp3](http://other.web.re01.sycdn.kuwo.cn/resource/n3/75/88/1814616326.mp3)
